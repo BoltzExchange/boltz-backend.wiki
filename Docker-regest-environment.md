@@ -1,5 +1,5 @@
 Prerequisites:
-- Node.js version v0.15.0 or higher (preferable the latest LTS)
+- Node.js version v10.15.0 or higher (preferably the latest LTS)
 - Docker
 
 To use the [regtest Docker image](https://cloud.docker.com/u/boltz/repository/docker/boltz/regtest) for other purposes than running the integration tests execute `npm run docker:start`. This command will create a new container with a prepared regtest environment.
@@ -65,4 +65,4 @@ alias lncliltc2='lncli --rpcserver=127.0.0.1:11010 --tlscertpath=$lndCert --maca
 export PATH="$boltzDir/bin:$PATH"
 ```
 
-Please note that theses aliases require you to have [Bitcoin Core](https://github.com/bitcoin/bitcoin), [Litecoin Core](https://github.com/litecoin-project/litecoin) and [LND](https://github.com/lightningnetwork/lnd/) installed locally. Although executing commands with the executables in the regtest image would be possible, CLI tools that are installed locally are way more responsive and have a lower startup time.
+Please note that these aliases require you to have [Bitcoin Core](https://github.com/bitcoin/bitcoin), [Litecoin Core](https://github.com/litecoin-project/litecoin) and [LND](https://github.com/lightningnetwork/lnd/) installed locally. Although executing commands with the executables in the regtest image would be possible, CLI tools that are installed locally are way more responsive and have a lower startup time.
